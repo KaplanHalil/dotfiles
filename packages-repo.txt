@@ -91,7 +91,6 @@ lua51
 luarocks
 man-db
 mariadb-libs
-minecraft-launcher
 mise-bin
 mkinitcpio
 moonlight-qt
