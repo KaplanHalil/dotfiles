@@ -108,6 +108,7 @@ nss-mdns
 nvidia-container-toolkit
 nvidia-open-dkms
 nvidia-utils
+nvtop
 obsidian
 obs-studio
 ollama-cuda
