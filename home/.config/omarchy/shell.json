@@ -11,6 +11,16 @@
           "formatAlt": "d MMMM 'W'ww yyyy",
           "id": "omarchy.clock",
           "verticalFormat": "HH\n—\nmm"
+        },
+        {
+          "calculationMethod": 13,
+          "hanafi": false,
+          "id": "io.github.salemsayed.omaprayers",
+          "latitude": "40.80276",
+          "locationLabel": "Gebze",
+          "locationLabelAr": "",
+          "longitude": "29.43068",
+          "timezone": "Europe/Istanbul"
         }
       ],
       "left": [
@@ -33,16 +43,6 @@
         },
         {
           "id": "omarchy.spacer"
-        },
-        {
-          "calculationMethod": 13,
-          "hanafi": false,
-          "id": "io.github.salemsayed.omaprayers",
-          "latitude": "40.80276",
-          "locationLabel": "Gebze",
-          "locationLabelAr": "",
-          "longitude": "29.43068",
-          "timezone": "Europe/Istanbul"
         },
         {
           "id": "omarchy.tray"
