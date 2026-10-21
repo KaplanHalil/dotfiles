@@ -1,4 +1,2 @@
 # Explicitly installed AUR packages (yay)
 meteobar-bin
-verifpal
-verifpal-debug
