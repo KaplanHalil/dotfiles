@@ -7,6 +7,9 @@
           "id": "omarchy.indicators"
         },
         {
+          "id": "omarchy.weather"
+        },
+        {
           "format": "dddd HH:mm",
           "formatAlt": "d MMMM 'W'ww yyyy",
           "id": "omarchy.clock",
@@ -34,9 +37,6 @@
       "right": [
         {
           "id": "omarchy.keyboard-layout"
-        },
-        {
-          "id": "omarchy.weather"
         },
         {
           "id": "omarchy.system-update"
@@ -88,7 +88,7 @@
       ]
     },
     "position": "top",
-    "transparent": false
+    "transparent": true
   },
   "idle": {
     "lock": 300,
