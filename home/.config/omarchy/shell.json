@@ -57,15 +57,24 @@
           "id": "io.github.twiking.omasettings"
         },
         {
+          "id": "io.github.jondkinney.omapop"
+        },
+        {
           "id": "jrmmhm.pocket",
-          "members": "omaplug, ubeyidah.omaclock, io.github.twiking.omasettings"
+          "members": "omaplug, ubeyidah.omaclock, io.github.twiking.omasettings, io.github.jondkinney.omapop"
         },
         {
           "id": "omarchy.agents"
         },
         {
-          "id": "meviusisback.hw-monitor",
-          "mode": "labels"
+          "cpuStyle": "cores",
+          "gpuDevice": "auto",
+          "id": "io.github.kaplanhalil.topstats",
+          "showCpuValue": false,
+          "showNetwork": true
+        },
+        {
+          "id": "omarchy.power"
         },
         {
           "id": "omarchy.network"
@@ -78,9 +87,6 @@
         },
         {
           "id": "jankeesvw.notification-center"
-        },
-        {
-          "id": "omarchy.power"
         },
         {
           "id": "siob.power-actions"
@@ -97,6 +103,9 @@
   "plugins": [
     {
       "id": "omarchy-resizeable.resizeable"
+    },
+    {
+      "id": "fkcodes.key-promoter"
     }
   ],
   "version": 1
