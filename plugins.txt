@@ -2,6 +2,7 @@ id                                         commit                               
 fkcodes.key-promoter                       21c2b7184a33d800132ac2b6fb66aa31ae70de9a https://github.com/ForrestKnight/omarchy-key-promoter.git
 io.github.ehlxr.advanced-workspaces        76605c83eefdd84eb49562845b0ca58a0eeb6519 https://github.com/ehlxr/advanced-workspaces.git
 io.github.jondkinney.omapop                7d6b1aa0e5cb14f7d8bf24f9e78ffcad5deb00f7 https://github.com/jondkinney/omapop.git
+io.github.kaplanhalil.gazette              ba996400e10ea2aaf52e794ccde400a0d32bc6f8 https://github.com/KaplanHalil/omarchy-gazette.git
 io.github.kaplanhalil.topstats             28d924e74027abb2a6e2b24015222cef18635d12 https://github.com/KaplanHalil/omarchy-topstats.git
 io.github.salemsayed.omaprayers            61101232c082bbe93b83a1f89a21903e5356b16f https://github.com/salemsayed/omaprayers.git
 io.github.twiking.omasettings              72cfe1640aaece2fef39e4dd155289510f07b2a8 https://github.com/twiking/omasettings.git
