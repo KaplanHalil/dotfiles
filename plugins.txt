@@ -1,5 +1,6 @@
 id                                         commit                                   repo
 io.github.ehlxr.advanced-workspaces        76605c83eefdd84eb49562845b0ca58a0eeb6519 https://github.com/ehlxr/advanced-workspaces.git
+io.github.kaplanhalil.topstats             d2ebca8d9387146838e6b3754cec89ccd679121b https://github.com/KaplanHalil/omarchy-topstats.git
 io.github.salemsayed.omaprayers            61101232c082bbe93b83a1f89a21903e5356b16f https://github.com/salemsayed/omaprayers.git
 io.github.twiking.omasettings              72cfe1640aaece2fef39e4dd155289510f07b2a8 https://github.com/twiking/omasettings.git
 jankeesvw.notification-center              5dbd5abadaba32d0333fed76798dfc7450448922 https://github.com/jankeesvw/omarchy-notification-center.git

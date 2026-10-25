@@ -55,6 +55,9 @@
           "id": "omarchy.tray"
         },
         {
+          "id": "io.github.kaplanhalil.topstats"
+        },
+        {
           "id": "omaplug"
         },
         {
@@ -69,10 +72,6 @@
         },
         {
           "id": "omarchy.agents"
-        },
-        {
-          "id": "meviusisback.hw-monitor",
-          "mode": "labels"
         },
         {
           "id": "omarchy.network"
