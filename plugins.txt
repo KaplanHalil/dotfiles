@@ -3,6 +3,7 @@ fkcodes.key-promoter                       21c2b7184a33d800132ac2b6fb66aa31ae70d
 io.github.ehlxr.advanced-workspaces        76605c83eefdd84eb49562845b0ca58a0eeb6519 https://github.com/ehlxr/advanced-workspaces.git
 io.github.jondkinney.omapop                7d6b1aa0e5cb14f7d8bf24f9e78ffcad5deb00f7 https://github.com/jondkinney/omapop.git
 io.github.kaplanhalil.gazette              b31f5dcb696f5e353c726bbbddf5e73a0cb2e30a https://github.com/KaplanHalil/omarchy-gazette.git
+io.github.kaplanhalil.quickdrawer          20e5956e7df652b2501d2720267ae0b22a707c10 https://github.com/KaplanHalil/omarchy-quick-drawer.git
 io.github.kaplanhalil.topstats             e317d098e2d396b379352181e1e751de14018bbe https://github.com/KaplanHalil/omarchy-topstats.git
 io.github.salemsayed.omaprayers            e101d4c251397ad71d7bd1fe5b6184b6050afa26 https://github.com/salemsayed/omaprayers.git
 io.github.twiking.omasettings              dfadccb1e7350f7cfebc37c40d390c58883f26d2 https://github.com/twiking/omasettings.git

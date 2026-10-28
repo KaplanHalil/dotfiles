@@ -4,7 +4,15 @@
     "layout": {
       "center": [
         {
-          "id": "omarchy.indicators"
+          "id": "io.github.kaplanhalil.quickdrawer",
+          "items": [
+            "caffeine",
+            "nightlight",
+            "dnd",
+            "screensaver",
+            "suspend",
+            "audio"
+          ]
         },
         {
           "id": "omarchy.weather"
@@ -45,9 +53,6 @@
           "id": "omarchy.spacer"
         },
         {
-          "id": "omarchy.tray"
-        },
-        {
           "id": "io.github.kaplanhalil.gazette"
         },
         {
@@ -64,7 +69,8 @@
         },
         {
           "id": "jrmmhm.pocket",
-          "members": "omaplug, ubeyidah.omaclock, io.github.twiking.omasettings, io.github.jondkinney.omapop"
+          "members": "omaplug, ubeyidah.omaclock, io.github.twiking.omasettings, io.github.jondkinney.omapop",
+          "pinned": ""
         },
         {
           "id": "omarchy.agents"
@@ -93,6 +99,9 @@
         },
         {
           "id": "siob.power-actions"
+        },
+        {
+          "id": "omarchy.tray"
         }
       ]
     },
