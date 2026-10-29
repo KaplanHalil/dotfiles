@@ -4,17 +4,6 @@
     "layout": {
       "center": [
         {
-          "id": "io.github.kaplanhalil.quickdrawer",
-          "items": [
-            "caffeine",
-            "nightlight",
-            "dnd",
-            "screensaver",
-            "suspend",
-            "audio"
-          ]
-        },
-        {
           "id": "omarchy.weather"
         },
         {
@@ -59,18 +48,10 @@
           "id": "omaplug"
         },
         {
-          "id": "ubeyidah.omaclock"
-        },
-        {
           "id": "io.github.twiking.omasettings"
         },
         {
           "id": "io.github.jondkinney.omapop"
-        },
-        {
-          "id": "jrmmhm.pocket",
-          "members": "omaplug, ubeyidah.omaclock, io.github.twiking.omasettings, io.github.jondkinney.omapop",
-          "pinned": ""
         },
         {
           "id": "omarchy.agents"
@@ -93,6 +74,26 @@
         },
         {
           "id": "omarchy.monitor"
+        },
+        {
+          "id": "io.github.kaplanhalil.quickdrawer",
+          "items": [
+            "caffeine",
+            "ext:omarchy.weather",
+            "nightlight",
+            "dnd",
+            "screensaver",
+            "suspend",
+            "audio",
+            "network",
+            "ext:io.github.twiking.omasettings",
+            "ext:io.github.jondkinney.omapop",
+            "monitor",
+            "reminders",
+            "ext:omaplug",
+            "ext:io.github.kaplanhalil.gazette",
+            "ext:omarchy.system-update"
+          ]
         },
         {
           "id": "jankeesvw.notification-center"

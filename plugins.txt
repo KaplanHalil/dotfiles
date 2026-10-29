@@ -3,13 +3,11 @@ fkcodes.key-promoter                       21c2b7184a33d800132ac2b6fb66aa31ae70d
 io.github.ehlxr.advanced-workspaces        76605c83eefdd84eb49562845b0ca58a0eeb6519 https://github.com/ehlxr/advanced-workspaces.git
 io.github.jondkinney.omapop                7d6b1aa0e5cb14f7d8bf24f9e78ffcad5deb00f7 https://github.com/jondkinney/omapop.git
 io.github.kaplanhalil.gazette              b31f5dcb696f5e353c726bbbddf5e73a0cb2e30a https://github.com/KaplanHalil/omarchy-gazette.git
-io.github.kaplanhalil.quickdrawer          20e5956e7df652b2501d2720267ae0b22a707c10 https://github.com/KaplanHalil/omarchy-quick-drawer.git
+io.github.kaplanhalil.quickdrawer          19e8ba32a227082368342f5e8f498cada70900c8 https://github.com/KaplanHalil/omarchy-quick-drawer.git
 io.github.kaplanhalil.topstats             e317d098e2d396b379352181e1e751de14018bbe https://github.com/KaplanHalil/omarchy-topstats.git
 io.github.salemsayed.omaprayers            e101d4c251397ad71d7bd1fe5b6184b6050afa26 https://github.com/salemsayed/omaprayers.git
 io.github.twiking.omasettings              dfadccb1e7350f7cfebc37c40d390c58883f26d2 https://github.com/twiking/omasettings.git
 jankeesvw.notification-center              87235f1c1334ec3fa9c20aa7a97b0a732267326c https://github.com/jankeesvw/omarchy-notification-center.git
-jrmmhm.pocket                              81c90494f812c9f58a66e8a0e68a78c59197c1c0 https://github.com/jrmmhm/omarchy-pocket.git
 omaplug                                    64df56e876846247ded550890c52b7b190776b3e https://github.com/fross100/omaplug.git
 omarchy-resizeable.resizeable              7c83184577b9d318c008030a98399819c540010e https://github.com/v3moreno/omarchy-resizeable.git
 siob.power-actions                         0480aebfcc1dafc051290a9cdfe85545a5d22e44 https://github.com/Johnathicc/omarchy-bios-plugin.git
-ubeyidah.omaclock                          dadca5c573274e4dee41c5771405d4b4fd2e8b9a https://github.com/ubeyidah/omaclock.git
