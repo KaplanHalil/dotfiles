@@ -30,3 +30,5 @@ require("default.hypr.toggles")
 
 -- Load settings written by OmaSettings (omasettings:managed).
 require("hypr.omasettings")
+
+require("hypr.omacast")

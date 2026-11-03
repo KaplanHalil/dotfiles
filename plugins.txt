@@ -1,5 +1,6 @@
 id                                         commit                                   repo
 fkcodes.key-promoter                       21c2b7184a33d800132ac2b6fb66aa31ae70de9a https://github.com/ForrestKnight/omarchy-key-promoter.git
+gladimdim.config-sync                      c714c0440b15bc23b71a1045a71ef77593c9f312 https://github.com/gladimdim/omarchy-config-sync-plugin.git
 io.github.ehlxr.advanced-workspaces        76605c83eefdd84eb49562845b0ca58a0eeb6519 https://github.com/ehlxr/advanced-workspaces.git
 io.github.jondkinney.omapop                7d6b1aa0e5cb14f7d8bf24f9e78ffcad5deb00f7 https://github.com/jondkinney/omapop.git
 io.github.kaplanhalil.gazette              292ee2c7ed80709b89fa1bcbd3a1d4b98cb4428b https://github.com/KaplanHalil/omarchy-gazette.git
@@ -11,3 +12,4 @@ jankeesvw.notification-center              87235f1c1334ec3fa9c20aa7a97b0a7322673
 omaplug                                    64df56e876846247ded550890c52b7b190776b3e https://github.com/fross100/omaplug.git
 omarchy-resizeable.resizeable              7c83184577b9d318c008030a98399819c540010e https://github.com/v3moreno/omarchy-resizeable.git
 siob.power-actions                         0480aebfcc1dafc051290a9cdfe85545a5d22e44 https://github.com/Johnathicc/omarchy-bios-plugin.git
+typecraft.omacast                          98bd0bb1cd1adf787afc704ff31f951d3c938708 https://github.com/typecraft-dev/oma-cast.git

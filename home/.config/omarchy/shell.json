@@ -39,6 +39,9 @@
           "id": "omarchy.system-update"
         },
         {
+          "id": "gladimdim.config-sync"
+        },
+        {
           "id": "omarchy.spacer"
         },
         {
@@ -57,13 +60,6 @@
           "id": "omarchy.agents"
         },
         {
-          "cpuStyle": "cores",
-          "gpuDevice": "auto",
-          "id": "io.github.kaplanhalil.topstats",
-          "showCpuValue": false,
-          "showNetwork": true
-        },
-        {
           "id": "omarchy.power"
         },
         {
@@ -74,6 +70,13 @@
         },
         {
           "id": "omarchy.monitor"
+        },
+        {
+          "cpuStyle": "cores",
+          "gpuDevice": "auto",
+          "id": "io.github.kaplanhalil.topstats",
+          "showCpuValue": false,
+          "showNetwork": true
         },
         {
           "id": "io.github.kaplanhalil.quickdrawer",
@@ -119,6 +122,9 @@
     },
     {
       "id": "fkcodes.key-promoter"
+    },
+    {
+      "id": "typecraft.omacast"
     }
   ],
   "version": 1
