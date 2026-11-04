@@ -87,6 +87,7 @@
             "dnd",
             "screensaver",
             "suspend",
+            "ext:gladimdim.config-sync",
             "audio",
             "network",
             "ext:io.github.twiking.omasettings",
