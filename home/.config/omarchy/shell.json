@@ -28,7 +28,9 @@
           "id": "omarchy.menu"
         },
         {
-          "id": "io.github.ehlxr.advanced-workspaces"
+          "id": "io.github.kaplanhalil.compact-workspaces",
+          "compactIds": true,
+          "compactOnStart": true
         }
       ],
       "right": [
@@ -39,13 +41,10 @@
           "id": "omarchy.system-update"
         },
         {
-          "id": "gladimdim.config-sync"
+          "id": "kaplanhalil.omarchy-sync"
         },
         {
           "id": "omarchy.spacer"
-        },
-        {
-          "id": "io.github.kaplanhalil.gazette"
         },
         {
           "id": "omaplug"
@@ -87,7 +86,6 @@
             "dnd",
             "screensaver",
             "suspend",
-            "ext:gladimdim.config-sync",
             "audio",
             "network",
             "ext:io.github.twiking.omasettings",

@@ -1,9 +1,8 @@
 id                                         commit                                   repo
 fkcodes.key-promoter                       21c2b7184a33d800132ac2b6fb66aa31ae70de9a https://github.com/ForrestKnight/omarchy-key-promoter.git
 gladimdim.config-sync                      c714c0440b15bc23b71a1045a71ef77593c9f312 https://github.com/gladimdim/omarchy-config-sync-plugin.git
-io.github.ehlxr.advanced-workspaces        76605c83eefdd84eb49562845b0ca58a0eeb6519 https://github.com/ehlxr/advanced-workspaces.git
 io.github.jondkinney.omapop                7d6b1aa0e5cb14f7d8bf24f9e78ffcad5deb00f7 https://github.com/jondkinney/omapop.git
-io.github.kaplanhalil.gazette              292ee2c7ed80709b89fa1bcbd3a1d4b98cb4428b https://github.com/KaplanHalil/omarchy-gazette.git
+io.github.kaplanhalil.compact-workspaces   02113f6562aef2a0f744923d7fe7a28ef78bc624 https://github.com/KaplanHalil/omarchy-compact-workspaces.git
 io.github.kaplanhalil.quickdrawer          96914b3feffcb5ef011990716930796cc273207b https://github.com/KaplanHalil/omarchy-quick-drawer.git
 io.github.kaplanhalil.topstats             b75982d28a3ffc6d020934bc7ea9fbbf9bd62c68 https://github.com/KaplanHalil/omarchy-topstats.git
 io.github.salemsayed.omaprayers            e101d4c251397ad71d7bd1fe5b6184b6050afa26 https://github.com/salemsayed/omaprayers.git
