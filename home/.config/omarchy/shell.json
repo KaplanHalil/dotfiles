@@ -41,7 +41,7 @@
           "id": "omarchy.system-update"
         },
         {
-          "id": "kaplanhalil.omarchy-sync"
+          "id": "io.github.kaplanhalil.sync"
         },
         {
           "id": "omarchy.spacer"
@@ -81,12 +81,12 @@
           "id": "io.github.kaplanhalil.quickdrawer",
           "items": [
             "caffeine",
+            "audio",
             "ext:omarchy.weather",
             "nightlight",
             "dnd",
             "screensaver",
             "suspend",
-            "audio",
             "network",
             "ext:io.github.twiking.omasettings",
             "ext:io.github.jondkinney.omapop",
