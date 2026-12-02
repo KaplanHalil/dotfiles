@@ -1,0 +1,112 @@
+{
+  "bar": {
+    "centerAnchor": "omarchy.clock",
+    "layout": {
+      "center": [
+        {
+          "id": "omarchy.indicators"
+        },
+        {
+          "id": "omarchy.weather"
+        },
+        {
+          "format": "dddd HH:mm",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "omarchy.clock",
+          "verticalFormat": "HH\n—\nmm"
+        },
+        {
+          "calculationMethod": 13,
+          "hanafi": false,
+          "id": "io.github.salemsayed.omaprayers",
+          "latitude": "40.80276",
+          "locationLabel": "Gebze",
+          "locationLabelAr": "",
+          "longitude": "29.43068",
+          "timezone": "Europe/Istanbul"
+        }
+      ],
+      "left": [
+        {
+          "id": "omarchy.menu"
+        },
+        {
+          "id": "io.github.ehlxr.advanced-workspaces"
+        }
+      ],
+      "right": [
+        {
+          "id": "omarchy.keyboard-layout"
+        },
+        {
+          "id": "omarchy.system-update"
+        },
+        {
+          "id": "omarchy.spacer"
+        },
+        {
+          "id": "omarchy.tray"
+        },
+        {
+          "id": "omaplug"
+        },
+        {
+          "id": "ubeyidah.omaclock"
+        },
+        {
+          "id": "io.github.twiking.omasettings"
+        },
+        {
+          "id": "io.github.jondkinney.omapop"
+        },
+        {
+          "id": "jrmmhm.pocket",
+          "members": "omaplug, ubeyidah.omaclock, io.github.twiking.omasettings, io.github.jondkinney.omapop"
+        },
+        {
+          "id": "omarchy.agents"
+        },
+        {
+          "cpuStyle": "cores",
+          "gpuDevice": "auto",
+          "id": "io.github.kaplanhalil.topstats",
+          "showCpuValue": false,
+          "showNetwork": true
+        },
+        {
+          "id": "omarchy.power"
+        },
+        {
+          "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.audio"
+        },
+        {
+          "id": "omarchy.monitor"
+        },
+        {
+          "id": "jankeesvw.notification-center"
+        },
+        {
+          "id": "siob.power-actions"
+        }
+      ]
+    },
+    "position": "top",
+    "transparent": false
+  },
+  "idle": {
+    "lock": 300,
+    "screensaver": 150
+  },
+  "plugins": [
+    {
+      "id": "omarchy-resizeable.resizeable"
+    },
+    {
+      "id": "fkcodes.key-promoter"
+    }
+  ],
+  "version": 1
+}

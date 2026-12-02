@@ -1,0 +1,132 @@
+{
+  "bar": {
+    "centerAnchor": "omarchy.clock",
+    "layout": {
+      "center": [
+        {
+          "id": "omarchy.weather"
+        },
+        {
+          "format": "dddd HH:mm",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "omarchy.clock",
+          "verticalFormat": "HH\n—\nmm"
+        },
+        {
+          "calculationMethod": 13,
+          "hanafi": false,
+          "id": "io.github.salemsayed.omaprayers",
+          "latitude": "40.80276",
+          "locationLabel": "Gebze",
+          "locationLabelAr": "",
+          "longitude": "29.43068",
+          "timezone": "Europe/Istanbul"
+        }
+      ],
+      "left": [
+        {
+          "id": "omarchy.menu"
+        },
+        {
+          "id": "io.github.ehlxr.advanced-workspaces"
+        }
+      ],
+      "right": [
+        {
+          "id": "omarchy.keyboard-layout"
+        },
+        {
+          "id": "omarchy.system-update"
+        },
+        {
+          "id": "gladimdim.config-sync"
+        },
+        {
+          "id": "omarchy.spacer"
+        },
+        {
+          "id": "io.github.kaplanhalil.gazette"
+        },
+        {
+          "id": "omaplug"
+        },
+        {
+          "id": "io.github.twiking.omasettings"
+        },
+        {
+          "id": "io.github.jondkinney.omapop"
+        },
+        {
+          "id": "omarchy.agents"
+        },
+        {
+          "id": "omarchy.power"
+        },
+        {
+          "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.audio"
+        },
+        {
+          "id": "omarchy.monitor"
+        },
+        {
+          "cpuStyle": "cores",
+          "gpuDevice": "auto",
+          "id": "io.github.kaplanhalil.topstats",
+          "showCpuValue": false,
+          "showNetwork": true
+        },
+        {
+          "id": "io.github.kaplanhalil.quickdrawer",
+          "items": [
+            "caffeine",
+            "ext:omarchy.weather",
+            "nightlight",
+            "dnd",
+            "screensaver",
+            "suspend",
+            "ext:gladimdim.config-sync",
+            "audio",
+            "network",
+            "ext:io.github.twiking.omasettings",
+            "ext:io.github.jondkinney.omapop",
+            "monitor",
+            "reminders",
+            "ext:omaplug",
+            "ext:io.github.kaplanhalil.gazette",
+            "ext:omarchy.system-update"
+          ]
+        },
+        {
+          "id": "jankeesvw.notification-center"
+        },
+        {
+          "id": "siob.power-actions"
+        },
+        {
+          "id": "omarchy.tray"
+        }
+      ]
+    },
+    "position": "top",
+    "transparent": false
+  },
+  "idle": {
+    "lock": 300,
+    "screensaver": 150
+  },
+  "plugins": [
+    {
+      "id": "omarchy-resizeable.resizeable"
+    },
+    {
+      "id": "fkcodes.key-promoter"
+    },
+    {
+      "id": "typecraft.omacast"
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "monitorMode": "active",
+  "monitorLock": "",
+  "animations": true,
+  "blades": {
+    "left": {
+      "open": true,
+      "width": 380,
+      "mode": "docked",
+      "slots": [
+        {
+          "id": "files",
+          "modules": [
+            {
+              "module": "files",
+              "state": {}
+            }
+          ],
+          "active": 0,
+          "collapsed": false,
+          "fraction": -1
+        },
+        {
+          "id": "properties",
+          "modules": [
+            {
+              "module": "properties",
+              "state": {}
+            }
+          ],
+          "active": 0,
+          "collapsed": false,
+          "fraction": 0.34
+        }
+      ]
+    },
+    "right": {
+      "open": true,
+      "width": 360,
+      "mode": "docked",
+      "slots": [
+        {
+          "id": "notes",
+          "modules": [
+            {
+              "module": "welcome",
+              "state": {}
+            },
+            {
+              "module": "notes",
+              "state": {}
+            }
+          ],
+          "active": 0,
+          "collapsed": false,
+          "fraction": -1
+        }
+      ]
+    }
+  }
+}
