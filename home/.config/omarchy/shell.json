@@ -1,16 +1,44 @@
 {
   "bar": {
-    "centerAnchor": "omarchy.clock",
     "layout": {
       "center": [
-        {
-          "id": "omarchy.weather"
-        },
         {
           "format": "dddd HH:mm",
           "formatAlt": "d MMMM 'W'ww yyyy",
           "id": "omarchy.clock",
           "verticalFormat": "HH\n—\nmm"
+        }
+      ],
+      "centerBegin": [
+        {
+          "id": "omarchy.weather"
+        }
+      ],
+      "centerEnd": [
+        {
+          "id": "omarchy.elsewhen",
+          "cities": [
+            {
+              "name": "Istanbul",
+              "zone": "Asia/Istanbul"
+            },
+            {
+              "name": "Tokyo",
+              "zone": "Asia/Tokyo"
+            },
+            {
+              "name": "Los Angeles",
+              "zone": "America/Los_Angeles"
+            },
+            {
+              "name": "New York",
+              "zone": "America/New_York"
+            },
+            {
+              "name": "London",
+              "zone": "Europe/London"
+            }
+          ]
         },
         {
           "calculationMethod": 13,
@@ -28,12 +56,15 @@
           "id": "omarchy.menu"
         },
         {
-          "id": "io.github.kaplanhalil.compact-workspaces",
           "compactIds": true,
-          "compactOnStart": true
+          "compactOnStart": true,
+          "id": "io.github.kaplanhalil.compact-workspaces"
         }
       ],
       "right": [
+        {
+          "id": "omarchy.tray"
+        },
         {
           "id": "omarchy.keyboard-layout"
         },
@@ -63,6 +94,9 @@
         },
         {
           "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.mv7plus"
         },
         {
           "id": "omarchy.audio"
@@ -102,14 +136,14 @@
         },
         {
           "id": "siob.power-actions"
-        },
-        {
-          "id": "omarchy.tray"
         }
       ]
     },
     "position": "top",
     "transparent": true
+  },
+  "dock": {
+    "visibility": "hidden"
   },
   "idle": {
     "lock": 300,
