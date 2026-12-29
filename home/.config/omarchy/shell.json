@@ -1,5 +1,6 @@
 {
   "bar": {
+    "background": "glassy",
     "layout": {
       "center": [
         {
@@ -16,7 +17,6 @@
       ],
       "centerEnd": [
         {
-          "id": "omarchy.elsewhen",
           "cities": [
             {
               "name": "Istanbul",
@@ -38,7 +38,8 @@
               "name": "London",
               "zone": "Europe/London"
             }
-          ]
+          ],
+          "id": "omarchy.elsewhen"
         },
         {
           "calculationMethod": 13,
@@ -139,8 +140,7 @@
         }
       ]
     },
-    "position": "top",
-    "transparent": true
+    "position": "top"
   },
   "dock": {
     "visibility": "hidden"
