@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "glassy",
+    "background": "opaque",
     "layout": {
       "center": [
         {
@@ -128,7 +128,6 @@
             "monitor",
             "reminders",
             "ext:omaplug",
-            "ext:io.github.kaplanhalil.gazette",
             "ext:omarchy.system-update"
           ]
         },

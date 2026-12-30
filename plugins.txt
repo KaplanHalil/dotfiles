@@ -2,9 +2,9 @@ id                                         commit                               
 fkcodes.key-promoter                       21c2b7184a33d800132ac2b6fb66aa31ae70de9a https://github.com/ForrestKnight/omarchy-key-promoter.git
 gladimdim.config-sync                      c714c0440b15bc23b71a1045a71ef77593c9f312 https://github.com/gladimdim/omarchy-config-sync-plugin.git
 io.github.jondkinney.omapop                7d6b1aa0e5cb14f7d8bf24f9e78ffcad5deb00f7 https://github.com/jondkinney/omapop.git
-io.github.kaplanhalil.compact-workspaces   e11689fb09cdfe16a08f20749be47e2266968cde https://github.com/KaplanHalil/omarchy-compact-workspaces.git
-io.github.kaplanhalil.quickdrawer          9eba3b15c2ccf01f09f8ea3b45c3aff45c973de2 https://github.com/KaplanHalil/omarchy-quick-drawer.git
-io.github.kaplanhalil.sync                 6f0a0d212fb9936b7f971a1607a809cbc273b002 https://github.com/KaplanHalil/omarchy-sync-plugin.git
+io.github.kaplanhalil.compact-workspaces   37973540abcf9fc3faaab77aee37070341ce531a https://github.com/KaplanHalil/omarchy-compact-workspaces.git
+io.github.kaplanhalil.quickdrawer          3db2c8045816be5f1087273655cad7c01b6f63da https://github.com/KaplanHalil/omarchy-quick-drawer.git
+io.github.kaplanhalil.sync                 cfb1f1912da63b1917588ed0364177111ae9208a https://github.com/KaplanHalil/omarchy-sync-plugin.git
 io.github.kaplanhalil.topstats             68badee4bd2b6075e3312385c622bdc15daa064f https://github.com/KaplanHalil/omarchy-topstats.git
 io.github.salemsayed.omaprayers            e101d4c251397ad71d7bd1fe5b6184b6050afa26 https://github.com/salemsayed/omaprayers.git
 io.github.twiking.omasettings              dfadccb1e7350f7cfebc37c40d390c58883f26d2 https://github.com/twiking/omasettings.git
