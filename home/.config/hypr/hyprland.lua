@@ -32,3 +32,6 @@ require("default.hypr.toggles")
 require("hypr.omasettings")
 
 require("hypr.omacast")
+
+-- Keep apps on the Intel GPU when the desktop runs there.
+require("hypr.igpu")
